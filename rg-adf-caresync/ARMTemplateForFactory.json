@@ -1640,10 +1640,10 @@
 						"timeZone": "India Standard Time",
 						"schedule": {
 							"minutes": [
-								0
+								30
 							],
 							"hours": [
-								14
+								17
 							]
 						}
 					}
